@@ -74,7 +74,33 @@ This creates possibilities for:
 - Stream-verified tournaments  
 - Trustless rewards  
 - Cross-game data reuse  
-- Community tools that react to live gameplay  
+- Community tools that react to live gameplay
+
+- ┌──────────────────────────────────────────────┐
+│                Presentation Layer             │
+│  (UI, HUD, Animations, Game Screens)          │
+└──────────────────────────────────────────────┘
+┌──────────────────────────────────────────────┐
+│              Gameplay Logic Layer             │
+│ PlayerController  •  EnemyController          │
+│ PowerupSystem     •  ProjectileSystem         │
+│ ScoreSystem       •  DifficultyScaler         │
+└──────────────────────────────────────────────┘
+┌──────────────────────────────────────────────┐
+│              Game Management Layer            │
+│ GameManager      •  EventManager             │
+│ ObjectPooler     •  LevelGenerator           │
+└──────────────────────────────────────────────┘
+┌──────────────────────────────────────────────┐
+│            SDS Integration Layer (Web3)       │
+│ SDSStreamWriter  •  SDSStreamParser           │
+│ LeaderboardClient (API)                       │
+└──────────────────────────────────────────────┘
+┌──────────────────────────────────────────────┐
+│           Services & Utility Layer            │
+│ AudioService  •  DataFormatter  •  RNG        │
+└──────────────────────────────────────────────┘
+
 
 <br>
 
